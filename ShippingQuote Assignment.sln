@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShippingQuote Assignment", "ShippingQuote Assignment.csproj", "{F682F77C-08B9-4FC7-89AC-EA9731C5D612}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F682F77C-08B9-4FC7-89AC-EA9731C5D612}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F682F77C-08B9-4FC7-89AC-EA9731C5D612}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F682F77C-08B9-4FC7-89AC-EA9731C5D612}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F682F77C-08B9-4FC7-89AC-EA9731C5D612}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ADFA95FA-6A07-47BC-A6B8-C704D77853BF}
+	EndGlobalSection
+EndGlobal
